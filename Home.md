@@ -12,4 +12,4 @@ Helt konkret betyder det at:
 * Company F er underleverandør for: Company E (Primær udbyder: Systematic)
 * Company F bruger som underleverandør: Company G
 
-Se venligst projektets Wiki sider for flere detaljer: MainPage
+Se venligst projektets Wiki sider for flere detaljer: [MainPage](MainPage)
